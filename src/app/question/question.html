@@ -1,0 +1,17 @@
+<mat-card class="question-card">
+  <mat-card-header>
+    <mat-card-title>{{ question().question }}</mat-card-title>
+  </mat-card-header>
+
+  <mat-card-content>
+    <mat-list>
+      @for (ans of question().answers; track ans; let i = $index) {
+        <mat-list-item>
+          <mat-icon matListItemIcon *ngIf="i === question().correctAnswer" color="primary">check_circle</mat-icon>
+          <mat-icon matListItemIcon *ngIf="i !== question().correctAnswer">radio_button_unchecked</mat-icon>
+          <span [class.correct-text]="i === question().correctAnswer">{{ ans }}</span>
+        </mat-list-item>
+      }
+    </mat-list>
+  </mat-card-content>
+</mat-card>

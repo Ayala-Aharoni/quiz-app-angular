@@ -1,0 +1,20 @@
+<div class="list-wrapper">
+  <h1 class="list-title">מאגר שאלות קיים</h1>
+
+
+
+  <mat-divider></mat-divider>
+
+  <div class="cards-container">
+    @if (questionSvc.questions().length > 0) {
+      @for (q of questionSvc.questions(); track q.id) {
+        <app-question [question]="q"></app-question>
+      }
+    } @else {
+      <div class="empty-state">
+        <mat-icon>sentiment_dissatisfied</mat-icon>
+        <p>לא נמצאו שאלות במערכת</p>
+      </div>
+    }
+  </div>
+</div>

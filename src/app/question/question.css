@@ -1,0 +1,14 @@
+.question-card {
+    margin-bottom: 20px;
+    border-right: 5px solid #3f51b5; /* פס צבעוני בצד (מתאים ל-RTL) */
+  }
+  
+  .correct-text {
+    font-weight: bold;
+    color: #2e7d32; /* ירוק של הצלחה */
+  }
+  
+  mat-card-title {
+    margin-bottom: 15px !important;
+    color: #333;
+  }
